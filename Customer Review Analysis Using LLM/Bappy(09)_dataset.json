@@ -1,0 +1,402 @@
+[
+  {
+    "Message":"Worst shopping experience I have had online; the representative was rude and dismissive.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"I forgot my password and the reset email isn't arriving. What should I do?",
+    "Category":"Question"
+  },
+  {
+    "Message":"The stitching on the bag started coming apart after only two weeks of normal use.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Is there a warranty on the standing desk, and how long does it last?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Impressed by how quickly my order was packed and shipped, especially during the holiday rush.",
+    "Category":"Good"
+  },
+  {
+    "Message":"I am asking for a full reimbursement of $89 for the tablet that stopped turning on.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"The headphones sound amazing and the battery lasts all week. Best purchase I've made this year.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The screen on this phone case scratches way too easily. Very disappointing.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Can you tell me if the blue sneakers are available in size 43?",
+    "Category":"Question"
+  },
+  {
+    "Message":"How do I change the delivery address for an order I placed this morning?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I'm requesting a refund for the dress because it doesn't fit and I no longer want it.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"I want my money back.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Which payment methods do you accept for international orders?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Fantastic experience from start to finish.",
+    "Category":"Good"
+  },
+  {
+    "Message":"I am very happy with your service.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Refund me immediately for the duplicate charge on my card.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Terrible quality. The colors faded after one wash.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Thank you to the team for following up personally after my order was delayed; I really appreciated the courtesy.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The item looks nothing like the photos on your site; the material is cheap and flimsy.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Give me a refund. The wrong item was sent twice and I am done waiting.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Could you process a refund for my late delivery? The gift missed the occasion entirely.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Delivery took nearly a month, and the tracking page never updated once. Awful experience.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Please issue a refund to my bank account for the cancelled order. I have not received anything.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Absolutely love the blender. It is powerful, quiet, and easy to clean.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Please refund my payment for order 48213 since the item never showed up.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Package was left in the rain and the box was completely soaked through.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Do you ship to Bangladesh, and what are the shipping charges?",
+    "Category":"Question"
+  },
+  {
+    "Message":"The jacket fits perfectly and the fabric feels far better than I expected for the price.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The vacuum is defective, so I would like a full refund to my original payment method.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Your website crashed three times while I was trying to pay, and I'm tired of this.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Will the winter coat be back in stock before December?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Nobody has answered my emails in over a week, and that is unacceptable customer service.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Please return my money for the subscription box; I was billed after I cancelled.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"When will my order arrive?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Does this laptop come with a charger included in the box?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I have been shopping with you for three years and every single order has arrived exactly as described.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Delivery was two days ahead of schedule, and the packaging was neat. Thank you!",
+    "Category":"Good"
+  },
+  {
+    "Message":"The product arrived damaged.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Could someone explain why my tracking number shows no updates since Tuesday?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I would like the payment returned to my account for the broken speaker I received last week.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Is the cotton bedsheet set machine washable?",
+    "Category":"Question"
+  },
+  {
+    "Message":"The charger stopped working on the third day and feels like a toy.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"The new app update is smooth and checkout takes seconds now. Nice work.",
+    "Category":"Good"
+  },
+  {
+    "Message":"What are the dimensions of the 55-inch TV stand?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Your support agent resolved my address change in minutes and was genuinely friendly about it.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Great quality, will definitely order again.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Kindly reverse the charge on my credit card; I cancelled this order yesterday.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Two of the four glasses in my set were cracked when I opened the box, and there was no padding at all.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"My daughter adored the birthday gift set, and it arrived beautifully wrapped. Thanks a lot for the extra care.",
+    "Category":"Good"
+  },
+  {
+    "Message":"I was charged twice for the same order and nobody at support seemed to care.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"The discount code worked perfectly and the whole checkout flow felt polished.",
+    "Category":"Good"
+  },
+  {
+    "Message":"App keeps logging me out, and my cart empties every time. Very frustrating.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Where can I find the invoice for my purchase from last month?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I was overcharged at checkout and want the difference refunded to my card today.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"This blender doesn't work at all. I demand a refund right now.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"I would like my money returned for the online course since the videos won't play.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Please refund my order.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"The sofa is more comfortable than it looked online, and assembly took barely twenty minutes.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Thank you for the quick response, my issue was solved right away.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Credit the amount back to my debit card for the faulty monitor, please.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Is it possible to add another item to my order before it ships?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Sizes run way smaller than your chart says, which makes ordering clothes a gamble.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Ordering was effortless and the shipment turned up the very next morning.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The zipper broke the first time I used the suitcase.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"How can I track a parcel that I ordered as a guest without an account?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Kindly cancel my purchase and return the full payment to my wallet balance.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Can I get a refund for the concert tickets you sold me? The event was cancelled.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"I am requesting a payment reversal for the order I accidentally placed twice.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"I'd like a refund for the broken lamp; I've attached photos of the damage.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Could you let me know if the coffee machine is 110V or 220V?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Are the wireless earbuds compatible with both iPhone and Android?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Item description said waterproof, but my phone pouch let water in during a light drizzle.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"My husband loves the watch you recommended. Great taste and great prices!",
+    "Category":"Good"
+  },
+  {
+    "Message":"Does the moisturizer contain fragrance? I have sensitive skin.",
+    "Category":"Question"
+  },
+  {
+    "Message":"Your delivery driver threw the parcel over my gate, and the contents rattled when I picked it up.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Wow, the tracking updates were so accurate that I knew the exact hour my parcel would land.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Poor packaging; the bottle leaked and ruined the other items in the box.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Excellent packaging, everything inside arrived intact and well protected.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Really pleased with the running shoes; they are light, supportive, and true to size.",
+    "Category":"Good"
+  },
+  {
+    "Message":"What time does your customer service team open?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Customer service promised a callback three times and never called.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Superb service, and the replacement cable you sent as a bonus was a lovely surprise.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The mattress smells strongly of chemicals even after airing it out for a week.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"The tablet lags constantly and the battery drains within three hours. Not what was advertised.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"I want a refund for my membership renewal; it was charged without my approval.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Please give me a full refund for the shoes; they were the wrong color and I don't want an exchange.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Can I pay in installments for the gaming chair?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I received a used item with fingerprints all over the screen. Unprofessional.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Do you offer gift wrapping for orders over fifty dollars?",
+    "Category":"Question"
+  },
+  {
+    "Message":"My order confirmation email never arrived. Can you resend it?",
+    "Category":"Question"
+  },
+  {
+    "Message":"How many days does standard shipping usually take to Chittagong?",
+    "Category":"Question"
+  },
+  {
+    "Message":"I waited on hold for forty minutes and then the call was dropped. Pathetic support.",
+    "Category":"Bad"
+  },
+  {
+    "Message":"Send my money back, because the parcel was lost in transit and never reached me.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"I just wanted to say your customer support team is wonderful. Karen walked me through the setup patiently.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Will the discounted price on the camera apply if I order tomorrow?",
+    "Category":"Question"
+  },
+  {
+    "Message":"Five stars! The perfume smells exactly like the sample and lasts all day.",
+    "Category":"Good"
+  },
+  {
+    "Message":"Refund the shipping fee and the item cost. The delivery arrived three weeks late and I no longer need it.",
+    "Category":"Refund"
+  },
+  {
+    "Message":"Which size should I pick if I am 175 cm tall and weigh 70 kg?",
+    "Category":"Question"
+  },
+  {
+    "Message":"This is my fourth purchase from your store, and the quality has never let me down.",
+    "Category":"Good"
+  },
+  {
+    "Message":"The wooden shelf arrived with missing screws and a warped panel, so I couldn't assemble it.",
+    "Category":"Bad"
+  }
+]

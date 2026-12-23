@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Hey, are we still meeting for lunch at 1 PM today?",
+    "label": "not_spam"
+  },
+  {
+    "text": "Congratulations! You won a $1,000 gift card. Click here to claim now!",
+    "label": "spam"
+  },
+  {
+    "text": "Can you send over the updated project timeline before Friday?",
+    "label": "not_spam"
+  },
+  {
+    "text": "URGENT: Your account has been suspended. Verify your password immediately.",
+    "label": "spam"
+  },
+  {
+    "text": "The synthesis run finished. Timing report is in the shared folder.",
+    "label": "not_spam"
+  },
+  {
+    "text": "You have been selected for a FREE iPhone. Reply YES to claim.",
+    "label": "spam"
+  },
+  {
+    "text": "Please review my Verilog changes for the FIFO module.",
+    "label": "not_spam"
+  },
+  {
+    "text": "Limited offer! 90% off all software licenses, today only. Buy now!",
+    "label": "spam"
+  },
+  {
+    "text": "STA shows two setup violations on the CDC path.",
+    "label": "not_spam"
+  },
+  {
+    "text": "Your parcel is on hold. Pay the $2 customs fee at this link.",
+    "label": "spam"
+  },
+  {
+    "text": "Reminder: design review meeting moved to 3 PM tomorrow.",
+    "label": "not_spam"
+  },
+  {
+    "text": "WINNER!! Claim your cash prize before midnight. Call now.",
+    "label": "spam"
+  },
+  {
+    "text": "I pushed the new testbench. Coverage is at 92 percent now.",
+    "label": "not_spam"
+  },
+  {
+    "text": "Earn $5,000 a week from home. No experience needed. Sign up today!",
+    "label": "spam"
+  },
+  {
+    "text": "Can you check why the DRC run failed on block B?",
+    "label": "not_spam"
+  },
+  {
+    "text": "Your bank card is blocked. Send your PIN to unlock it.",
+    "label": "spam"
+  },
+  {
+    "text": "Thanks for the help with the floorplan yesterday.",
+    "label": "not_spam"
+  },
+  {
+    "text": "Hot singles in your area want to meet you tonight. Click here.",
+    "label": "spam"
+  },
+  {
+    "text": "Leaving early today, will finish the LVS fixes tomorrow morning.",
+    "label": "not_spam"
+  },
+  {
+    "text": "Final notice: your lottery reward expires in 24 hours. Act now!",
+    "label": "spam"
+  }
+]
